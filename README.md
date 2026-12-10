@@ -15,12 +15,12 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/leetin234/slot-chain"><img src="assets/slot.gif" width="100%" alt="SLOT CHAIN 시연"></a>
-<h3><a href="https://github.com/leetin234/slot-chain">SLOT CHAIN</a></h3>
-<b>차가 막혀 늦어도 식당 테이블이 비지 않게</b>
-<p>정체로 예약에 늦을 것 같으면, 같은 식당 예약 손님들끼리 시간을 돌려 바꾸는 안을 찾아 줍니다. 모두 동의하면 예약 시간과 내비 목적지가 함께 바뀝니다.</p>
-<sub>현대자동차그룹 차량용 앱 개발 공모전 · 팀 프로젝트 · 공동 기획 · <a href="https://github.com/leetin234/slot-chain">저장소</a></sub><br>
-<code>Kotlin</code> <code>Jetpack Compose</code> <code>Android Automotive</code>
+<a href="https://qhrtn002-design.github.io/eyeguard/"><img src="assets/eyeguard.gif" width="100%" alt="아이가드 웹 데모, 가까이 다가가면 화면이 흐려지는 모습"></a>
+<h3><a href="https://github.com/qhrtn002-design/eyeguard">아이가드 (눈지킴이)</a></h3>
+<b>아이가 화면에 코를 박을 듯 다가가면, 화면이 먼저 흐려지게</b>
+<p>전면 카메라로 얼굴과 화면 사이 거리를 재고, 30cm보다 가까워지면 보던 앱 위에 흐림 막을 씌웁니다. 다시 물러나면 선명해집니다. 카메라 영상은 기기 밖으로 나가지 않습니다.</p>
+<sub>안드로이드 앱(테스트 버전) · <a href="https://qhrtn002-design.github.io/eyeguard/">웹 데모 체험</a> · <a href="https://github.com/qhrtn002-design/eyeguard">저장소</a></sub><br>
+<code>Kotlin</code> <code>CameraX</code> <code>MediaPipe</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/leetin234/stadium-live"><img src="assets/stadium.gif" width="100%" alt="STADIUM LIVE 시연"></a>
@@ -52,4 +52,4 @@
 
 ## 프로젝트에서 다룬 기술
 
-<img src="https://img.shields.io/badge/Kotlin-14212B?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack_Compose-14212B?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Godot-14212B?style=flat-square&logo=godotengine&logoColor=white" alt="Godot"> <img src="https://img.shields.io/badge/WebGL-14212B?style=flat-square&logo=webgl&logoColor=white" alt="WebGL"> <img src="https://img.shields.io/badge/Claude_Code-14212B?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code">
+<img src="https://img.shields.io/badge/Kotlin-14212B?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack_Compose-14212B?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/MediaPipe-14212B?style=flat-square&logo=google&logoColor=white" alt="MediaPipe"> <img src="https://img.shields.io/badge/Godot-14212B?style=flat-square&logo=godotengine&logoColor=white" alt="Godot"> <img src="https://img.shields.io/badge/WebGL-14212B?style=flat-square&logo=webgl&logoColor=white" alt="WebGL"> <img src="https://img.shields.io/badge/Claude_Code-14212B?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code">
