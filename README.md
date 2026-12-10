@@ -19,7 +19,7 @@
 <h3><a href="https://github.com/qhrtn002-design/eyeguard">아이가드 (눈지킴이)</a></h3>
 <b>아이가 화면에 코를 박을 듯 다가가면, 화면이 먼저 흐려지게</b>
 <p>전면 카메라로 얼굴과 화면 사이 거리를 재고, 30cm보다 가까워지면 보던 앱 위에 흐림 막을 씌웁니다. 다시 물러나면 선명해집니다. 카메라 영상은 기기 밖으로 나가지 않습니다.</p>
-<sub>안드로이드 앱(테스트 버전) · <a href="https://qhrtn002-design.github.io/eyeguard/">웹 데모 체험</a> · <a href="https://github.com/qhrtn002-design/eyeguard">저장소</a></sub><br>
+<sub>개인 프로젝트 · 안드로이드 앱(테스트 버전) · <a href="https://qhrtn002-design.github.io/eyeguard/">웹 데모 체험</a> · <a href="https://github.com/qhrtn002-design/eyeguard">저장소</a></sub><br>
 <code>Kotlin</code> <code>CameraX</code> <code>MediaPipe</code>
 </td>
 <td width="50%" valign="top">
