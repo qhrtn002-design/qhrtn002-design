@@ -41,12 +41,23 @@
 <code>Godot 4</code> <code>GDScript</code> <code>WebGL</code>
 </td>
 <td width="50%" valign="top">
+<a href="https://diamond-144.qhrtn002.chatgpt.site/"><img src="assets/diamond144.png" width="100%" alt="다이아몬드 144 첫 화면"></a>
+<h3><a href="https://diamond-144.qhrtn002.chatgpt.site/">다이아몬드 144</a></h3>
+<b>아버지가 응원하던 에이스와 내가 좋아한 4번 타자가 한 팀에</b>
+<p>1982~2026년 KBO 실제 기록에서 구단·시즌 룰렛으로 17명을 뽑아 나만의 올타임 팀을 만들고, 2026 전력의 9개 구단과 144경기를 치르는 웹 게임입니다. 시대마다 다른 기록을 한 기준으로 비교하는 점수를 직접 설계하고, 데이터 출처와 한계를 화면에 그대로 밝혔습니다.</p>
+<sub>개인 프로젝트 · 비공식 팬 게임 · <a href="https://diamond-144.qhrtn002.chatgpt.site/">플레이하기</a></sub><br>
+<code>JavaScript</code> <code>KBO 기록 1982–2026</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <img src="assets/juyu.png" width="100%" alt="주유, 기획 단계">
 <h3>주유</h3>
 <b>어떤 술을 골라야 할지 모를 때</b>
 <p>국내 전통주를 추천받는 서비스입니다. 친구와 함께 무엇을 어떻게 추천할지부터 정하고 있습니다.</p>
 <sub>친구와 공동 기획 · 기획 단계, 저장소 비공개</sub>
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
