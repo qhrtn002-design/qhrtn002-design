@@ -30,11 +30,11 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/yeoul.gif" width="100%" alt="여울 시연">
-<h3>여울</h3>
+<a href="https://github.com/qhrtn002-design/qhrtn002-design/blob/main/assets/yeoul.mp4"><img src="assets/yeoul.gif" width="100%" alt="여울 시연"></a>
+<h3><a href="https://github.com/qhrtn002-design/qhrtn002-design/blob/main/assets/yeoul.mp4">여울</a></h3>
 <b>떠나기 어려운 날, 화면 속 계곡에서 쉬어 가기</b>
 <p>실제 자연 경관을 닮은 계곡과 마을을 걸으며 캠프를 짓고 사진을 찍는 게임입니다. 경쟁과 전투 대신 탐험과 휴식에 집중했습니다.</p>
-<sub>2인 팀 · 공동 기획 · 개발 중</sub><br>
+<sub>2인 팀 · 공동 기획 · 개발 중 · <a href="https://github.com/qhrtn002-design/qhrtn002-design/blob/main/assets/yeoul.mp4">시연 영상 47초</a></sub><br>
 <code>Godot 4</code> <code>GDScript</code> <code>WebGL</code>
 </td>
 <td width="50%" valign="top">
