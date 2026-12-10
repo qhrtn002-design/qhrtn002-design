@@ -1,75 +1,60 @@
+<a href="https://qhrtn002-design.github.io/portfolio/"><img src="assets/banner.png" alt="서희수, 사람이 겪는 한 장면에서 출발해 서비스를 기획합니다" width="100%"></a>
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=360&text=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94+%EC%84%9C%ED%9D%AC%EC%88%98%EC%9E%85%EB%8B%88%EB%8B%A4&fontSize=60&fontAlign=50&fontAlignY=50&desc=%EB%B0%B1%EC%97%94%EB%93%9C+%EB%8F%84%EC%A0%84+%EC%A4%91..&descSize=20&descAlign=50&descAlignY=60)
+<p>
+  <a href="https://qhrtn002-design.github.io/portfolio/"><img src="https://img.shields.io/badge/포트폴리오-시연_영상과_함께_보기-14212B?style=flat-square" alt="포트폴리오"></a>
+  <a href="mailto:heesu710@naver.com"><img src="https://img.shields.io/badge/메일-heesu710@naver.com-D9412E?style=flat-square" alt="메일"></a>
+</p>
 
-<br>
+운전 중인 사람, 여행지에서 말문이 막힌 사람처럼 누군가 겪는 한 장면에서 아이디어를 찾습니다.
+팀원들과 함께 기획하고, 기획안을 바탕으로 AI 코딩 도구에 구현을 맡기며 결과를 확인해 끝까지 만들어 보고 있습니다.
 
-## 🛠️ 기술 스택 (Tech Stack)
+## 대표 프로젝트
 
-<div align="center">
-  <p><strong>Languages & Frameworks</strong></p>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JPA(Hibernate)-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
-  
-  <p><strong>Database</strong></p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-  
-  <p><strong>Infra & DevOps</strong></p>
-  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-  
-  <p><strong>Tools</strong></p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white"/>
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://qhrtn002-design.github.io/portfolio/#slot"><img src="assets/slot.gif" width="100%" alt="SLOT CHAIN 시연"></a>
+<h3><a href="https://qhrtn002-design.github.io/portfolio/#slot">SLOT CHAIN</a></h3>
+<b>차가 막혀 늦어도 식당 테이블이 비지 않게</b>
+<p>정체로 예약에 늦을 것 같으면, 같은 식당 예약 손님들끼리 시간을 돌려 바꾸는 안을 찾아 줍니다. 모두 동의하면 예약 시간과 내비 목적지가 함께 바뀝니다.</p>
+<sub>현대자동차그룹 차량용 앱 개발 공모전 · 팀 프로젝트 · 공동 기획</sub><br>
+<code>Kotlin</code> <code>Jetpack Compose</code> <code>Android Automotive</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://qhrtn002-design.github.io/portfolio/#stadium"><img src="assets/stadium.gif" width="100%" alt="STADIUM LIVE 시연"></a>
+<h3><a href="https://qhrtn002-design.github.io/portfolio/#stadium">STADIUM LIVE</a></h3>
+<b>운전 중에도 9회말 끝내기를 차 안에서</b>
+<p>라디오 중계에 맞춰 심박과 함성을 얹고, 차 안 조명과 바람까지 움직입니다. 끝내기 안타가 나오면 응원팀 색 조명이 차 안을 채웁니다.</p>
+<sub>현대자동차그룹 차량용 앱 개발 공모전 · 3인 팀 · 공동 기획</sub><br>
+<code>Kotlin</code> <code>Media3</code> <code>Pleos Vehicle SDK</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://qhrtn002-design.github.io/portfolio/#sda"><img src="assets/sda.gif" width="100%" alt="Seven Days Away 시연"></a>
+<h3><a href="https://qhrtn002-design.github.io/portfolio/#sda">Seven Days Away</a></h3>
+<b>뉴욕 입국심사대 앞에서 말문이 막히지 않게</b>
+<p>입국심사, 짐 찾기, 지하철처럼 뉴욕 여행에서 실제로 마주칠 장면을 3D로 걸으며 영어로 해결합니다. 음성 인식과 대화 판정은 유료 API 없이 내 컴퓨터에서 돌아갑니다.</p>
+<sub>3인 팀 · 공동 기획 · 개발 중</sub><br>
+<code>TypeScript</code> <code>Three.js</code> <code>whisper.cpp</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://qhrtn002-design.github.io/portfolio/#yeoul"><img src="assets/yeoul.gif" width="100%" alt="여울 시연"></a>
+<h3><a href="https://qhrtn002-design.github.io/portfolio/#yeoul">여울</a></h3>
+<b>떠나기 어려운 날, 화면 속 계곡에서 쉬어 가기</b>
+<p>실제 자연 경관을 닮은 계곡과 마을을 걸으며 캠프를 짓고 사진을 찍는 게임입니다. 경쟁과 전투 대신 탐험과 휴식에 집중했습니다.</p>
+<sub>2인 팀 · 공동 기획 · 개발 중</sub><br>
+<code>Godot 4</code> <code>GDScript</code> <code>WebGL</code>
+</td>
+</tr>
+</table>
 
-<br>
+## 프로젝트에서 다룬 기술
 
-## 🚀 주요 프로젝트 (Projects)
+<img src="https://img.shields.io/badge/Kotlin-14212B?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack_Compose-14212B?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/TypeScript-14212B?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Three.js-14212B?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"> <img src="https://img.shields.io/badge/Godot-14212B?style=flat-square&logo=godotengine&logoColor=white" alt="Godot"> <img src="https://img.shields.io/badge/Claude_Code-14212B?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code">
 
-| 프로젝트명 | 설명 | 기술 스택 | 링크 |
-| :--- | :--- | :--- | :--- |
-| **프로젝트 A** | 📝 온라인 커뮤니티 서비스 | `Java`, `Spring Boot`, `JPA`, `MySQL`, `AWS` | [GitHub](https://github.com/your-github-username/project-a) |
-| **프로젝트 B** | 🛒 실시간 상품 추천 API | `Java`, `Spring Boot`, `Redis`, `Kafka` | [GitHub](https://github.com/your-github-username/project-b) |
-| **프로젝트 C** | 🔐 소셜 로그인 인증 서버 | `Spring Security`, `OAuth 2.0`, `JWT` | [GitHub](https://github.com/your-github-username/project-c) |
+## 그 밖의 작업
 
-<br>
-
-## 📊 GitHub 통계 (GitHub Stats)
-
-<div align="center">
-
-[![your-github-username's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-  
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=your-github-username&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-  
-</div>
-
-<br>
-
-## 📞 연락처 및 블로그 (Contact & Blog)
-
-<div align="center">
-
-<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://your-blog.tistory.com"><img src="https://img.shields.io/badge/Tistory-000000?style=for-the-badge&logo=tistory&logoColor=white"/></a>
-<a href="https://velog.io/@your-velog-id"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white"/></a>
-
-</div>
-
-<br>
-
-<div align="center">
-  
-<p>방문해 주셔서 감사합니다! 😊</p>
-
-<!-- 방문자 수 카운터 -->
-<p><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fyour-github-username&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=visitors&edge_flat=false"/></p>
-  
-</div>
+| 프로젝트 | 내용 | 기술 |
+|---|---|---|
+| [BackpacKOR](https://backpackor.vercel.app/) | 여행 코스 추천 플랫폼, 팀 프로젝트 (2025.10) | TypeScript |
