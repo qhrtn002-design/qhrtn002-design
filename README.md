@@ -52,9 +52,3 @@
 ## 프로젝트에서 다룬 기술
 
 <img src="https://img.shields.io/badge/Kotlin-14212B?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack_Compose-14212B?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/TypeScript-14212B?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Three.js-14212B?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"> <img src="https://img.shields.io/badge/Godot-14212B?style=flat-square&logo=godotengine&logoColor=white" alt="Godot"> <img src="https://img.shields.io/badge/Claude_Code-14212B?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code">
-
-## 그 밖의 작업
-
-| 프로젝트 | 내용 | 기술 |
-|---|---|---|
-| [BackpacKOR](https://backpackor.vercel.app/) | 여행 코스 추천 플랫폼, 팀 프로젝트 (2025.10) | TypeScript |
