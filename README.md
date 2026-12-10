@@ -35,7 +35,7 @@
 <h3><a href="https://qhrtn002-design.github.io/portfolio/#yeoul">여울</a></h3>
 <b>떠나기 어려운 날, 화면 속 계곡에서 쉬어 가기</b>
 <p>실제 자연 경관을 닮은 계곡과 마을을 걸으며 캠프를 짓고 사진을 찍는 게임입니다. 경쟁과 전투 대신 탐험과 휴식에 집중했습니다.</p>
-<sub>2인 팀 · 공동 기획 · 개발 중</sub><br>
+<sub>2인 팀 · 공동 기획 · 개발 중, 저장소 비공개</sub><br>
 <code>Godot 4</code> <code>GDScript</code> <code>WebGL</code>
 </td>
 <td width="50%" valign="top">
